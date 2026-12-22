@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T10:27:14+08:00",
+    "generated_at": "2026-12-23T00:15:36+08:00",
     "scope": "TrendForce公开价格页当前快照",
     "license_boundary": "不抓取会员历史下载；历史仅由本项目每日公开快照自行积累。",
     "unit_policy": "不同报价类型不混加；单位显示为官网报价单位。"
@@ -32,7 +32,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 0,
@@ -57,7 +57,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 0,
@@ -82,7 +82,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 7,
@@ -107,7 +107,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 52,
@@ -132,7 +132,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 7,
@@ -157,7 +157,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 7,
@@ -182,7 +182,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 7,
@@ -207,7 +207,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 7,
@@ -232,7 +232,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 53,
@@ -257,7 +257,7 @@
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "public_snapshot",
+      "evidence_status": "stale_fallback",
       "freshness": {
         "status": "fresh",
         "age_days": 10,
@@ -3800,16 +3800,30 @@
     {
       "source": "dram",
       "url": "https://www.trendforce.com/price/dram/module_spot",
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "flash",
       "url": "https://www.trendforce.com/price/flash/ssd_street",
-      "status": "ok"
+      "status": "error"
     }
   ],
   "quality": {
-    "status": "ready",
-    "errors": []
+    "status": "partial",
+    "errors": [
+      "dram: TimeoutError: The read operation timed out",
+      "flash: TimeoutError: The read operation timed out",
+      "storage_dram_ddr5_16gb_spot: public quote row not found",
+      "storage_dram_ddr4_16gb_spot: public quote row not found",
+      "storage_dram_ddr5_rdimm_32gb: public quote row not found",
+      "storage_dram_ddr5_sodimm_8gb_contract: public quote row not found",
+      "storage_gddr6_8gb_spot: public quote row not found",
+      "storage_nand_mlc_64gb_spot: public quote row not found",
+      "storage_nand_tlc_512gb_spot: public quote row not found",
+      "storage_nand_tlc_256gb_spot: public quote row not found",
+      "storage_nand_128gb_contract: public quote row not found",
+      "storage_ssd_samsung_990pro_1tb: public quote row not found",
+      "本轮公开价格抓取失败，保留最近成功快照。"
+    ]
   }
 }
