@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T00:15:36+08:00",
+    "generated_at": "2026-12-23T08:49:53+08:00",
     "scope": "TrendForce公开价格页当前快照",
     "license_boundary": "不抓取会员历史下载；历史仅由本项目每日公开快照自行积累。",
     "unit_policy": "不同报价类型不混加；单位显示为官网报价单位。"
@@ -12,7 +12,7 @@
     "flat_count": 1,
     "down_count": 6,
     "up_breadth_pct": 30.0,
-    "history_points": 294
+    "history_points": 296
   },
   "metrics": [
     {
@@ -21,18 +21,18 @@
       "segment": "DDR5",
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
       "quote_type": "现货",
-      "price": 50.833,
-      "high": 64.0,
+      "price": 50.167,
+      "high": 63.0,
       "low": 34.5,
-      "change_pct": -0.97,
+      "change_pct": -1.31,
       "currency": "USD",
       "unit": "USD/官网报价单位",
-      "observed_at": "2026-12-21T18:10+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "observed_at": "2026-12-22T18:10+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
         "age_days": 0,
@@ -46,18 +46,18 @@
       "segment": "DDR4",
       "item": "DDR4 16Gb (2Gx8) 3200",
       "quote_type": "现货",
-      "price": 66.25,
+      "price": 66.0,
       "high": 94.0,
       "low": 37.0,
-      "change_pct": -1.12,
+      "change_pct": -0.38,
       "currency": "USD",
       "unit": "USD/官网报价单位",
-      "observed_at": "2026-12-21T18:10+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "observed_at": "2026-12-22T18:10+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
         "age_days": 0,
@@ -78,14 +78,14 @@
       "currency": "USD",
       "unit": "USD/官网报价单位",
       "observed_at": "2026-12-14T14:40+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
-        "age_days": 7,
+        "age_days": 8,
         "allowed_days": 21
       },
       "note": "仅保存公开页面当前快照；芯片、模组、晶圆与整盘报价单位不同，不做直接加总。"
@@ -103,14 +103,14 @@
       "currency": "USD",
       "unit": "USD/官网报价单位",
       "observed_at": "2026-10-30T15:00+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
-        "age_days": 52,
+        "age_days": 53,
         "allowed_days": 100
       },
       "note": "仅保存公开页面当前快照；芯片、模组、晶圆与整盘报价单位不同，不做直接加总。"
@@ -128,14 +128,14 @@
       "currency": "USD",
       "unit": "USD/官网报价单位",
       "observed_at": "2026-12-14T14:40+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/dram/module_spot",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
-        "age_days": 7,
+        "age_days": 8,
         "allowed_days": 21
       },
       "note": "仅保存公开页面当前快照；芯片、模组、晶圆与整盘报价单位不同，不做直接加总。"
@@ -153,14 +153,14 @@
       "currency": "USD",
       "unit": "USD/官网报价单位",
       "observed_at": "2026-12-14T14:40+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
-        "age_days": 7,
+        "age_days": 8,
         "allowed_days": 21
       },
       "note": "仅保存公开页面当前快照；芯片、模组、晶圆与整盘报价单位不同，不做直接加总。"
@@ -178,14 +178,14 @@
       "currency": "USD",
       "unit": "USD/官网报价单位",
       "observed_at": "2026-12-14T14:40+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
-        "age_days": 7,
+        "age_days": 8,
         "allowed_days": 21
       },
       "note": "仅保存公开页面当前快照；芯片、模组、晶圆与整盘报价单位不同，不做直接加总。"
@@ -203,14 +203,14 @@
       "currency": "USD",
       "unit": "USD/官网报价单位",
       "observed_at": "2026-12-14T14:40+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
-        "age_days": 7,
+        "age_days": 8,
         "allowed_days": 21
       },
       "note": "仅保存公开页面当前快照；芯片、模组、晶圆与整盘报价单位不同，不做直接加总。"
@@ -228,11 +228,11 @@
       "currency": "USD",
       "unit": "USD/官网报价单位",
       "observed_at": "2026-10-30T10:00+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
         "age_days": 53,
@@ -253,14 +253,14 @@
       "currency": "USD",
       "unit": "USD/官网报价单位",
       "observed_at": "2026-12-11T10:30+08:00",
-      "collected_at": "2026-12-22T10:27:14+08:00",
+      "collected_at": "2026-12-23T08:49:53+08:00",
       "source_name": "TrendForce公开价格页",
       "source_url": "https://www.trendforce.com/price/flash/ssd_street",
       "source_tier": 2,
-      "evidence_status": "stale_fallback",
+      "evidence_status": "public_snapshot",
       "freshness": {
         "status": "fresh",
-        "age_days": 10,
+        "age_days": 11,
         "allowed_days": 21
       },
       "note": "仅保存公开页面当前快照；芯片、模组、晶圆与整盘报价单位不同，不做直接加总。"
@@ -3794,36 +3794,46 @@
       "currency": "USD",
       "unit": "USD/官网报价单位",
       "source_url": "https://www.trendforce.com/price/dram/module_spot"
+    },
+    {
+      "date": "2026-12-22",
+      "metric_id": "storage_dram_ddr4_16gb_spot",
+      "product": "DRAM",
+      "segment": "DDR4",
+      "quote_type": "现货",
+      "price": 66.0,
+      "change_pct": -0.38,
+      "currency": "USD",
+      "unit": "USD/官网报价单位",
+      "source_url": "https://www.trendforce.com/price/dram/module_spot"
+    },
+    {
+      "date": "2026-12-22",
+      "metric_id": "storage_dram_ddr5_16gb_spot",
+      "product": "DRAM",
+      "segment": "DDR5",
+      "quote_type": "现货",
+      "price": 50.167,
+      "change_pct": -1.31,
+      "currency": "USD",
+      "unit": "USD/官网报价单位",
+      "source_url": "https://www.trendforce.com/price/dram/module_spot"
     }
   ],
   "sources": [
     {
       "source": "dram",
       "url": "https://www.trendforce.com/price/dram/module_spot",
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "flash",
       "url": "https://www.trendforce.com/price/flash/ssd_street",
-      "status": "error"
+      "status": "ok"
     }
   ],
   "quality": {
-    "status": "partial",
-    "errors": [
-      "dram: TimeoutError: The read operation timed out",
-      "flash: TimeoutError: The read operation timed out",
-      "storage_dram_ddr5_16gb_spot: public quote row not found",
-      "storage_dram_ddr4_16gb_spot: public quote row not found",
-      "storage_dram_ddr5_rdimm_32gb: public quote row not found",
-      "storage_dram_ddr5_sodimm_8gb_contract: public quote row not found",
-      "storage_gddr6_8gb_spot: public quote row not found",
-      "storage_nand_mlc_64gb_spot: public quote row not found",
-      "storage_nand_tlc_512gb_spot: public quote row not found",
-      "storage_nand_tlc_256gb_spot: public quote row not found",
-      "storage_nand_128gb_contract: public quote row not found",
-      "storage_ssd_samsung_990pro_1tb: public quote row not found",
-      "本轮公开价格抓取失败，保留最近成功快照。"
-    ]
+    "status": "ready",
+    "errors": []
   }
 }
